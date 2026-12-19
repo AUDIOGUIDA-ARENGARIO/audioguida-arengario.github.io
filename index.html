@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audioguida · Dieci Giornate 1849 · Arengario di Brescia</title>
+<meta name="description" content="Audioguida del pannello tattile sulla formella delle Dieci Giornate 1849 dell'Arengario di Piazza Vittoria, Brescia.">
+<style>
+:root{--bg:#27326e;--bg2:#1b2350;--cream:#f3ecdc;--pale:#c9cfe6;--acc:#f3c331;--red:#e0533d}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--cream);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:22px 18px 120px}
+.kick{letter-spacing:.18em;font-size:.78rem;color:var(--pale);font-weight:700;margin:0 0 6px}
+h1{font-size:1.9rem;line-height:1.12;margin:0 0 6px;font-weight:800}
+.sub{color:var(--pale);margin:0 0 18px}
+figure{margin:0 0 18px;border-radius:10px;overflow:hidden;border:1px solid rgba(201,207,230,.35);background:var(--bg2)}
+figure img{display:block;width:100%;height:auto}
+.player{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 12px;display:flex;align-items:center;gap:14px;border-bottom:1px solid rgba(201,207,230,.25)}
+#play{flex:0 0 auto;width:64px;height:64px;border-radius:50%;border:0;background:var(--cream);color:var(--bg2);cursor:pointer;display:grid;place-items:center}
+#play svg{width:30px;height:30px}
+.meta{flex:1;min-width:0}
+#now{font-weight:800;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:6px;background:rgba(201,207,230,.25);border-radius:3px;margin-top:8px;cursor:pointer;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--acc);border-radius:3px}
+#time{font-size:.82rem;color:var(--pale);margin-top:6px;font-variant-numeric:tabular-nums}
+ol{list-style:none;padding:0;margin:14px 0 0}
+li{border-bottom:1px solid rgba(201,207,230,.18);padding:6px 0 10px}
+.sec{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;padding:8px 0}
+.sec:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.num{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#fff;color:#1d1b18;display:grid;place-items:center;font-weight:800}
+.num.blank{background:transparent;border:2px solid var(--pale);color:var(--pale)}
+.tt{font-weight:800;font-size:1.1rem;flex:1}
+.ic::before{content:"▶";color:var(--pale);font-size:.9rem}
+li.on .tt{color:var(--acc)} li.on .ic::before{content:"♪";color:var(--acc)}
+li p{margin:2px 0 0 46px;line-height:1.55;color:var(--cream);font-size:1.02rem}
+li.on p{color:#fff}
+footer{margin-top:26px;color:var(--pale);font-size:.82rem;line-height:1.5}
+</style></head><body><main>
+<p class="kick">PANNELLO TATTILE · AUDIOGUIDA</p>
+<h1>Le Dieci Giornate · 1849</h1>
+<p class="sub">Arengario di Piazza Vittoria, Brescia · formella di Antonio Maraini, 1932</p>
+<figure><img src="formella.jpg" alt="Disegno tattile della formella: a sinistra il soldato austriaco, al centro il giovane insorto, a destra gli insorti dietro la barricata; in alto la scritta Dieci Giornate 1849." width="900" height="835"></figure>
+<div class="player" role="region" aria-label="Lettore audio">
+<button id="play" aria-label="Ascolta l'audioguida"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="ico" d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></button>
+<div class="meta"><div id="now">Ascolta l'audioguida</div><div class="bar" id="bar"><i id="fill"></i></div><div id="time">0:00 / 5:14</div></div>
+</div>
+<audio id="au" src="audioguida.mp3" preload="metadata"></audio>
+<ol id="list"><li><button class="sec" data-t="10.57" aria-label="Ascolta: La scena"><span class="num blank">•</span><span class="tt">La scena</span><span class="ic" aria-hidden="true"></span></button><p>Benvenuto davanti all&#x27;Arengario di Piazza Vittoria, a Brescia. L&#x27;Arengario è la tribuna in pietra da cui si parlava alla folla, costruita con la piazza e inaugurata nel 1932. Sul suo parapetto corrono dieci formelle scolpite da Antonio Maraini, che raccontano la storia della città, dall&#x27;epoca romana fino allo stemma di Brescia. Questa è la settima: le Dieci Giornate del 1849. Tra il 23 marzo e il primo aprile del 1849 i bresciani insorsero contro le truppe austriache e difesero la città per dieci giorni. Nella scena, a sinistra, un soldato austriaco avanza a grandi passi. Al centro un giovane insorto gli si slancia contro con la sciabola. Intorno a lui il popolo combatte da dietro una barricata di botti, ruote e pietre: c&#x27;è chi alza il pugno, chi grida, chi prende la mira e chi impugna un forcone. In alto si legge la scritta: Dieci Giornate, 1849. Nel pannello ogni figura ha un numero e una superficie diversa al tatto.</p></li><li><button class="sec" data-t="93.01" aria-label="Ascolta: Soldato austriaco"><span class="num">1</span><span class="tt">Soldato austriaco</span><span class="ic" aria-hidden="true"></span></button><p>È la figura più grande, sulla sinistra, in rosso. Avanza verso destra con un passo lungo: porta il kepì, lo zaino sulle spalle e la sciabola al fianco. Al tatto la sua superficie è a righe diagonali. Rappresenta la guarnigione austriaca che, dal Castello, teneva sotto tiro la città.</p></li><li><button class="sec" data-t="122.97" aria-label="Ascolta: Popolano col cappello"><span class="num">2</span><span class="tt">Popolano col cappello</span><span class="ic" aria-hidden="true"></span></button><p>In alto a destra c&#x27;è un uomo con la barba e un cappello a tesa larga, che alza il pugno contro il soldato. La sua superficie, come quella degli altri insorti, è puntinata.</p></li><li><button class="sec" data-t="143.02" aria-label="Ascolta: Giovane insorto"><span class="num">3</span><span class="tt">Giovane insorto</span><span class="ic" aria-hidden="true"></span></button><p>Al centro, in giallo, un giovane si slancia verso il soldato: con il braccio teso impugna la sciabola e tiene il fucile con la baionetta. La sua superficie è liscia.</p></li><li><button class="sec" data-t="161.85" aria-label="Ascolta: Insorto che grida"><span class="num">4</span><span class="tt">Insorto che grida</span><span class="ic" aria-hidden="true"></span></button><p>Più in basso un uomo calvo spalanca la bocca in un grido e tende il braccio verso il nemico: è il richiamo all&#x27;insurrezione.</p></li><li><button class="sec" data-t="176.48" aria-label="Ascolta: Insorto col berretto"><span class="num">5</span><span class="tt">Insorto col berretto</span><span class="ic" aria-hidden="true"></span></button><p>Accanto a lui un insorto con il berretto appoggia la guancia al fucile e prende la mira da dietro la barricata.</p></li><li><button class="sec" data-t="190.36" aria-label="Ascolta: Insorto col forcone"><span class="num">6</span><span class="tt">Insorto col forcone</span><span class="ic" aria-hidden="true"></span></button><p>Sulla destra, in seconda fila, un insorto con i capelli lunghi stringe il forcone con entrambe le mani.</p></li><li><button class="sec" data-t="204.35" aria-label="Ascolta: Barricata"><span class="num">7</span><span class="tt">Barricata</span><span class="ic" aria-hidden="true"></span></button><p>In basso c&#x27;è la barricata: una botte rovesciata, una ruota di carro e le pietre del selciato, ammucchiate per chiudere la strada ai soldati. Al tatto è a righe orizzontali.</p></li><li><button class="sec" data-t="223.20" aria-label="Ascolta: Armi"><span class="num">8</span><span class="tt">Armi</span><span class="ic" aria-hidden="true"></span></button><p>La sciabola, i fucili e il forcone sono lisci e in rilievo. Il forcone è un attrezzo dei campi diventato un&#x27;arma.</p></li><li><button class="sec" data-t="237.68" aria-label="Ascolta: Scritta"><span class="num">9</span><span class="tt">Scritta</span><span class="ic" aria-hidden="true"></span></button><p>In alto, al centro della formella, c&#x27;è la scritta in rilievo: Dieci Giornate, 1849.</p></li><li><button class="sec" data-t="252.28" aria-label="Ascolta: La mappa"><span class="num blank">•</span><span class="tt">La mappa</span><span class="ic" aria-hidden="true"></span></button><p>Nella mappa del pannello gli edifici sono in rilievo e la piazza è puntinata. L&#x27;Arengario è il segno rosso sul lato della piazza. Il cerchio blu indica dove ti trovi, proprio davanti all&#x27;Arengario.</p></li><li><button class="sec" data-t="270.89" aria-label="Ascolta: Le dieci formelle"><span class="num blank">•</span><span class="tt">Le dieci formelle</span><span class="ic" aria-hidden="true"></span></button><p>Le dieci formelle del parapetto, da sinistra a destra, sono: Brescia romana. Re Desiderio e i Longobardi. Arnaldo da Brescia. Berardo Maggi. L&#x27;assedio del 1438. Romanino e Moretto, le arti. Le Dieci Giornate del 1849, quella di questo pannello. La Grande Guerra. Il Fascismo. Lo stemma della città.</p></li></ol>
+<footer>Progetto di un pannello tattile e multisensoriale · Disegno 2 e Laboratorio di Rilievo dell'Architettura, Università degli Studi di Brescia, Gruppo 11, A.A. 2026-2027.<br>Tocca un titolo per ascoltare solo quella parte.</footer>
+</main>
+<script>
+const au=document.getElementById('au'),play=document.getElementById('play'),ico=document.getElementById('ico'),now=document.getElementById('now'),fill=document.getElementById('fill'),bar=document.getElementById('bar'),time=document.getElementById('time');
+const secs=[...document.querySelectorAll('.sec')],lis=[...document.querySelectorAll('#list li')],st=secs.map(b=>parseFloat(b.dataset.t));
+const PLAY='M7 4.5v15l12.5-7.5z',PAUSE='M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z';
+function fmt(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
+function cur(){let k=-1;for(let i=0;i<st.length;i++) if(au.currentTime>=st[i]-0.05) k=i;return k;}
+function ui(){const d=au.duration||314,k=cur();fill.style.width=(100*au.currentTime/d)+'%';time.textContent=fmt(au.currentTime)+' / '+fmt(d);
+ lis.forEach((l,i)=>l.classList.toggle('on',i===k&&!au.paused));now.textContent=k>=0?secs[k].querySelector('.tt').textContent:(au.paused?"Ascolta l'audioguida":'Introduzione');
+ ico.setAttribute('d',au.paused?PLAY:PAUSE);play.setAttribute('aria-label',au.paused?"Ascolta l'audioguida":'Metti in pausa');}
+play.addEventListener('click',()=>{if(au.paused) au.play(); else au.pause();});
+secs.forEach((b,i)=>b.addEventListener('click',()=>{au.currentTime=st[i];au.play();}));
+bar.addEventListener('click',e=>{const r=bar.getBoundingClientRect();if(au.duration) au.currentTime=au.duration*(e.clientX-r.left)/r.width;});
+['timeupdate','play','pause','loadedmetadata','ended'].forEach(ev=>au.addEventListener(ev,ui));
+</script></body></html>
